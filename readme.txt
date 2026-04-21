@@ -4,7 +4,7 @@ Tags: login, custom login, security, secure, admin, url, rename, hide login, bru
 Requires at least: 5.0
 Tested up to: 6.7
 Requires PHP: 8.2
-Stable tag: 2.0.0
+Stable tag: 2.0.2
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -69,6 +69,12 @@ Jika plugin keamanan Anda memiliki fitur "Hide Login" atau "Rename Login", **non
 3.  Halaman Developer & Studio: Informasi mengenai Imhiwww Studio dan layanan digitalnya.
 
 == Changelog ==
+
+= 2.0.2 (April 2026) =
+* **Patch:** Menghilangkan notifikasi *default* "Settings saved" ganda bawaan WordPress agar UI dasbor tetap bersih.
+
+= 2.0.1 (April 2026) =
+* **Patch:** Koreksi *username* dan URL endpoint API GitHub untuk memastikan sistem Auto-Updater berjalan lancar.
 
 = 2.0.0 (April 2026) =
 * [Major Update] Arsitektur kode direfaktor total menggunakan standar OOP (SOLID), Namespace, Strict Types, dan PSR-4 Autoloading.
