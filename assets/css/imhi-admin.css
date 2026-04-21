@@ -1,0 +1,397 @@
+/**
+ * Imhi Custom Login - Admin UI Styles
+ * @package Imhi\CustomLogin
+ * @author  Iman Himawan (Imhiwww Studio)
+ */
+
+/* ==========================================================================
+   1. CSS VARIABLES (Tema Global)
+   ========================================================================== */
+:root {
+    --imhi-primary:       #2563eb; /* Blue 600 */
+    --imhi-primary-hover: #1d4ed8; /* Blue 700 */
+    --imhi-bg-main:       #f8fafc; /* Slate 50 */
+    --imhi-bg-card:       #ffffff; /* White */
+    --imhi-border:        #e2e8f0; /* Slate 200 */
+    --imhi-text-dark:     #0f172a; /* Slate 900 */
+    --imhi-text-muted:    #475569; /* Slate 600 - Sedikit dipergelap agar lebih terbaca */
+    --imhi-success-bg:    #dcfce7; /* Green 100 */
+    --imhi-success-text:  #166534; /* Green 800 */
+    --imhi-radius:        10px;    /* Sedikit lebih melengkung */
+    --imhi-radius-sm:     6px;
+    --imhi-shadow-sm:     0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}
+
+/* ==========================================================================
+   2. LAYOUT DASAR & TIPOGRAFI
+   ========================================================================== */
+.imhi-dashboard {
+    max-width: 960px;
+    margin: 32px auto 32px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    color: var(--imhi-text-dark);
+}
+
+/* Header Layout */
+.imhi-header {
+    display: flex;	
+    align-items: center;
+    justify-content: space-between; /* Mendorong Social Links ke kiri dan Brand ke kanan */
+    margin-bottom: 32px;
+    padding: 0 4px;
+}
+
+/* Container Ikon Media Sosial */
+.imhi-social-links {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.imhi-social-item {
+    color: var(--imhi-text-muted);
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.imhi-social-item svg {
+    width: 20px;
+    height: 20px;
+}
+
+.imhi-social-item:hover {
+    color: var(--imhi-primary);
+    transform: translateY(-2px);
+}
+
+/* Warna Hover Spesifik (Opsional) */
+.imhi-social-item[title="Instagram"]:hover { color: #E4405F; }
+.imhi-social-item[title="Facebook"]:hover { color: #1877F2; }
+.imhi-social-item[title="YouTube"]:hover { color: #FF0000; }
+.imhi-social-item[title="GitHub"]:hover { color: #333; }
+
+/* Menyesuaikan Brand */
+.imhi-brand h2 {
+    font-size: 24px;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: -0.03em;
+    text-align: left;
+}
+
+.imhi-brand span {
+    color: var(--imhi-primary);
+}
+
+/* Container Utama */
+.imhi-dashboard-layout {
+    display: flex;
+    background: var(--imhi-bg-card);
+    border: 1px solid var(--imhi-border);
+    border-radius: var(--imhi-radius);
+    box-shadow: var(--imhi-shadow-sm);
+    overflow: hidden;
+    min-height: 550px;
+}
+
+/* ==========================================================================
+   3. SIDEBAR & NAVIGASI TAB
+   ========================================================================== */
+.imhi-sidebar {
+    width: 260px;
+    background: var(--imhi-bg-main);
+    border-right: 1px solid var(--imhi-border);
+    padding: 32px 0;
+    flex-shrink: 0;
+}
+
+.imhi-tab-btn {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 14px 28px;
+    background: transparent;
+    border: none;
+    border-right: 3px solid transparent;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--imhi-text-muted);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.imhi-tab-btn:hover {
+    color: var(--imhi-primary);
+    background: #f1f5f9;
+}
+
+.imhi-tab-btn.active {
+    color: var(--imhi-primary);
+    background: #eff6ff;
+    border-right-color: var(--imhi-primary);
+}
+
+/* ==========================================================================
+   4. AREA KONTEN & FORM
+   ========================================================================== */
+.imhi-content {
+    flex: 1;
+    padding: 40px 48px; /* Padding diperbesar agar tidak sesak */
+}
+
+.imhi-tab-panel {
+    display: none;
+    animation: fadeIn 0.4s ease-out forwards;
+}
+
+.imhi-tab-panel.active {
+    display: block;
+}
+
+.imhi-tab-panel h3 {
+    margin-top: 0;
+    font-size: 22px; /* Diperbesar sedikit */
+    font-weight: 700;
+    margin-bottom: 16px; /* Jarak antara judul dan paragraf */
+    color: var(--imhi-text-dark);
+}
+
+/* Paragraf & Deskripsi */
+.text-muted {
+    color: var(--imhi-text-muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 28px 0; /* Margin bawah yang lega sebelum elemen berikutnya */
+}
+
+p.text-muted strong {
+    color: var(--imhi-text-dark);
+}
+
+/* Elemen Form Wrapper */
+.imhi-form-group {
+    margin-bottom: 32px; /* Jarak antar grup form */
+}
+
+.imhi-form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px; /* Jarak label ke input box */
+    font-size: 14px;
+    color: var(--imhi-text-dark);
+}
+
+.imhi-form-group > p.text-muted {
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+/* Grid Layout */
+.imhi-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+/* Custom Input Group (URL Prefix + Input) */
+.imhi-input-group {
+    display: flex;
+    align-items: stretch; /* Memastikan prefix dan input tingginya sama */
+    border: 1px solid var(--imhi-border);
+    border-radius: var(--imhi-radius-sm);
+    overflow: hidden;
+    transition: all 0.2s;
+    background: var(--imhi-bg-card);
+}
+
+.imhi-input-group:focus-within {
+    border-color: var(--imhi-primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15); /* Efek glow yang lebih halus */
+}
+
+.imhi-prefix {
+    background: var(--imhi-bg-main);
+    padding: 0 16px;
+    border-right: 1px solid var(--imhi-border);
+    color: #94a3b8; /* Slate 400 */
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.imhi-input {
+    border: none !important;
+    box-shadow: none !important;
+    width: 100%;
+    padding: 12px 16px; /* Padding input diperbesar agar lebih tinggi dan mudah di-klik */
+    font-size: 14px;
+    color: var(--imhi-text-dark);
+}
+
+.imhi-input:focus {
+    outline: none;
+    box-shadow: none !important;
+}
+
+/* ==========================================================================
+   5. TOGGLE SWITCH INTERAKTIF
+   ========================================================================== */
+.imhi-toggle-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border: 1px solid var(--imhi-border);
+    border-radius: var(--imhi-radius);
+    margin-bottom: 16px;
+    background: var(--imhi-bg-card);
+    transition: border-color 0.2s;
+}
+
+.imhi-toggle-row:hover {
+    border-color: #cbd5e1;
+}
+
+.imhi-toggle-row h4 {
+    margin: 0 0 6px 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--imhi-text-dark);
+}
+
+.imhi-toggle-row p.text-muted {
+    margin: 0;
+    font-size: 13px;
+}
+
+.imhi-switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 26px;
+    flex-shrink: 0;
+    margin-left: 16px;
+}
+
+.imhi-switch input { opacity: 0; width: 0; height: 0; }
+
+.imhi-slider {
+    position: absolute; cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: #cbd5e1;
+    transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 24px;
+}
+
+.imhi-slider:before {
+    position: absolute; content: "";
+    height: 20px; width: 20px;
+    left: 3px; bottom: 3px;
+    background-color: white;
+    transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+input:checked + .imhi-slider { background-color: var(--imhi-primary); }
+input:checked + .imhi-slider:before { transform: translateX(20px); }
+
+/* ==========================================================================
+   6. PROFIL DEVELOPER & BRANDING
+   ========================================================================== */
+.imhi-dev-profile { display: flex; flex-direction: column; gap: 28px; }
+.imhi-dev-header { display: flex; align-items: center; gap: 20px; }
+.imhi-dev-avatar {
+    width: 72px; height: 72px;
+    background: linear-gradient(135deg, var(--imhi-primary), #60a5fa);
+    color: white; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px; font-weight: 700;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+.imhi-dev-info h3 { margin: 0; font-size: 22px; font-weight: 700; color: var(--imhi-text-dark); border: none; padding: 0;}
+.imhi-dev-info p { margin: 6px 0 0; color: var(--imhi-primary); font-weight: 500; font-size: 14px; }
+.imhi-dev-bio {
+    background: var(--imhi-bg-main); padding: 24px;
+    border-radius: var(--imhi-radius); border-left: 4px solid var(--imhi-primary);
+    font-size: 14px; line-height: 1.7; color: var(--imhi-text-dark);
+}
+.imhi-brand-box {
+    border: 1px solid var(--imhi-border); padding: 28px;
+    border-radius: var(--imhi-radius); background: var(--imhi-bg-card);
+}
+.imhi-brand-box h4 { margin: 0 0 12px 0; color: var(--imhi-primary); font-size: 16px; font-weight: 700; }
+.imhi-brand-box p { margin: 0 0 20px 0; font-size: 14px; line-height: 1.6; color: var(--imhi-text-muted);}
+.imhi-dev-actions { display: flex; gap: 12px; }
+
+/* ==========================================================================
+   7. TOMBOL & NOTIFIKASI
+   ========================================================================== */
+.imhi-btn-primary {
+    background: var(--imhi-primary);
+    color: #fff; border: none;
+    padding: 12px 28px; /* Tombol dibuat lebih besar */
+    border-radius: var(--imhi-radius-sm);
+    cursor: pointer; font-weight: 600; font-size: 14px;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);
+}
+
+.imhi-btn-primary:hover {
+    background: var(--imhi-primary-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(37, 99, 235, 0.3);
+}
+
+.imhi-btn-outline {
+    padding: 10px 20px;
+    border: 1px solid var(--imhi-primary);
+    color: var(--imhi-primary);
+    text-decoration: none; border-radius: var(--imhi-radius-sm);
+    font-size: 14px; font-weight: 600; transition: all 0.2s;
+}
+
+.imhi-btn-outline:hover { background: var(--imhi-primary); color: #fff; }
+
+.imhi-form-actions {
+    margin-top: 40px; /* Jarak yang jauh lebih lega ke batas bawah */
+    padding-top: 24px;
+    border-top: 1px solid var(--imhi-border);
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Notifikasi Sukses Global */
+.imhi-notice.success {
+    background: var(--imhi-success-bg);
+    color: var(--imhi-success-text);
+    padding: 16px 20px;
+    border-radius: var(--imhi-radius);
+    border-left: 4px solid #22c55e;
+    margin-bottom: 24px;
+    display: flex; align-items: center; font-size: 14px; font-weight: 500;
+    box-shadow: var(--imhi-shadow-sm);
+}
+
+/* Styling untuk notice inline yang ada di HTML sebelumnya */
+.imhi-notice {
+    line-height: 1.6;
+}
+
+.imhi-dev-footer {
+    text-align: center; font-size: 14px; color: var(--imhi-text-muted);
+    margin-top: 24px; line-height: 1.6;
+}
+
+/* ==========================================================================
+   8. ANIMASI UTILITAS
+   ========================================================================== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
