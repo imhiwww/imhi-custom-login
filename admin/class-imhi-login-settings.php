@@ -109,7 +109,7 @@ class Imhi_Login_Settings {
 
 		// 7. Redirect kembali ke halaman pengaturan dengan parameter sukses
 		$redirect_url = add_query_arg( 
-			[ 'page' => 'imhi-custom-login', 'updated' => '1' ], 
+			[ 'page' => 'imhi-custom-login', 'imhi_saved' => '1' ], 
 			admin_url( 'options-general.php' ) 
 		);
 		
