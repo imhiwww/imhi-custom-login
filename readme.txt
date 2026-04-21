@@ -70,6 +70,9 @@ Jika plugin keamanan Anda memiliki fitur "Hide Login" atau "Rename Login", **non
 
 == Changelog ==
 
+= 2.0.3 (April 2026) =
+* **Hotfix:** Perbaikan kode yang keliru pada rilis 2.0.2
+
 = 2.0.2 (April 2026) =
 * **Patch:** Menghilangkan notifikasi *default* "Settings saved" ganda bawaan WordPress agar UI dasbor tetap bersih.
 

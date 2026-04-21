@@ -3,7 +3,7 @@
  * Plugin Name:       Imhi Custom Login
  * Plugin URI:        https://imhiwww.com/plugins/imhi-custom-login
  * Description:       Sistem keamanan tingkat lanjut untuk menyembunyikan URL login, proteksi brute force, dan optimasi akses admin.
- * Version:           2.0.2
+ * Version:           2.0.3
  * Author:            Iman Himawan
  * Author URI:        https://imanhimawan.com
  * License:           GPL v2 or later
@@ -24,13 +24,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Definisi Konstanta Utama Plugin.
  */
-define( 'IMHI_LOGIN_VERSION', '2.0.2' );
+define( 'IMHI_LOGIN_VERSION', '2.0.3' );
 define( 'IMHI_LOGIN_PATH', plugin_dir_path( __FILE__ ) );
 define( 'IMHI_LOGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'IMHI_LOGIN_OPTION', 'imhi_login_settings' );
 
 /**
- * PSR-4 Autoloader Sederhana (VERSI DIPERBAIKI)
+ * PSR-4 Autoloader Sederhana
  * Sekarang mendukung mapping sub-direktori tanpa batas.
  */
 spl_autoload_register( function ( string $class ) {
