@@ -21,8 +21,8 @@ final class Plugin_Updater {
 	 * Konfigurasi Repositori GitHub Kamu.
 	 * PASTIKAN REPOSITORY INI BERSIFAT PUBLIC.
 	 */
-	private string $github_user = 'imanhimawan'; // Username GitHub kamu
-	private string $github_repo = 'imhi-custom-login'; // Nama repository kamu
+	private string $github_user = 'imhiwww'; // Username GitHub
+	private string $github_repo = 'imhi-custom-login'; // Nama repository
 
 	private string $plugin_slug;
 	private string $slug_name = 'imhi-custom-login';
