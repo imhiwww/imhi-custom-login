@@ -16,17 +16,17 @@ Bosan dengan URL login *default* (`/wp-admin` atau `/wp-login.php`) yang terus-m
 ## Fitur Utama
 
 * **Sembunyikan Pintu Depan & Samping** Akses ke `/wp-admin` dan `/wp-login.php` akan secara otomatis dialihkan ke halaman `404 Not Found` tema Anda secara instan tanpa *redirect loop*.
-* ⚡ **Cache-Safe & Performa Tinggi** Dioptimalkan penuh untuk *server* modern. Secara otomatis mengirimkan *header* Anti-Cache (`DONOTCACHEPAGE` & `X-LiteSpeed-Cache-Control`) untuk LiteSpeed, WP Rocket, dan Cloudflare agar tidak terjadi *error* gagal login.
+* **Cache-Safe & Performa Tinggi** Dioptimalkan penuh untuk *server* modern. Secara otomatis mengirimkan *header* Anti-Cache (`DONOTCACHEPAGE` & `X-LiteSpeed-Cache-Control`) untuk LiteSpeed, WP Rocket, dan Cloudflare agar tidak terjadi *error* gagal login.
 * **Proteksi Brute Force (Rate Limiter)** Blokir alamat IP (termasuk yang berada di balik proxy/CDN seperti Cloudflare) yang mencoba login gagal berkali-kali. Atur batas percobaan dan durasi blokir sesuai kebutuhan keamanan klien Anda.
 * **Tutup Pintu Belakang (XML-RPC)** Memblokir `xmlrpc.php` secara agresif dari tingkat *header* (menghapus `X-Pingback`) hingga eksekusi *file* langsung (menghasilkan *error* 403 Forbidden).
 * **UI/UX Dashboard Modern** Pengaturan rapi dengan sistem Tab, *toggle switch* interaktif, dan desain bersih ala aplikasi SaaS.
 
-## 🛠️ Syarat Sistem
+## Syarat Sistem
 
 * **WordPress:** Versi 5.0 atau lebih baru
 * **PHP:** Versi 8.2 atau lebih baru *(Wajib untuk standar OOP modern)*
 
-## 📥 Panduan Instalasi
+## Panduan Instalasi
 
 1. Download file `.zip` dari halaman [Releases](../../releases/latest).
 2. Login ke dashboard WordPress Anda.
